@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Mobile - Cửa Hàng Điện Thoại & Flagship Chính Hãng</title>
+  <meta name="description" content="Apex Mobile - Hệ thống bán lẻ điện thoại chính hãng Apple iPhone, Samsung Galaxy, Xiaomi, ASUS ROG Phone giá tốt nhất. Trả góp 0%, Bảo hành 24 tháng, Giao hỏa tốc 2H.">
+  <meta name="keywords" content="điện thoại chính hãng, iphone 15 pro max, samsung s24 ultra, apex mobile, gaming phone, mua dien thoai gia re">
+  
+  <!-- Remix Icon CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-items">
+        <div class="top-bar-item">
+          <i class="ri-phone-fill" style="color: var(--accent-cyan);"></i> Hotline mua hàng: <strong>1900 8888</strong> (Miễn phí)
+        </div>
+        <div class="top-bar-item">
+          <i class="ri-map-pin-2-fill" style="color: var(--accent-pink);"></i> Hơn 50 Showroom trên Toàn Quốc
+        </div>
+      </div>
+      <div class="top-bar-items" style="display: flex; gap: 16px;">
+        <span class="top-bar-item"><i class="ri-truck-line"></i> Giao hàng hỏa tốc 2H</span>
+        <span class="top-bar-item"><i class="ri-shield-check-line"></i> 100% Chính hãng VN/A</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container navbar">
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <i class="ri-smartphone-line"></i>
+        </div>
+        <div>
+          APEX <span class="gradient-text">MOBILE</span>
+        </div>
+      </a>
+
+      <!-- Search Input -->
+      <div class="search-box">
+        <i class="ri-search-line search-icon"></i>
+        <input type="text" id="search-input" class="search-input" placeholder="Tìm iPhone 15 Pro Max, Samsung S24 Ultra, Gaming Phone...">
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="btn btn-secondary" onclick="showToast('Hệ thống hỗ trợ tư vấn 24/7: 1900 8888', 'info')" style="padding: 10px 16px;">
+          <i class="ri-customer-service-2-line"></i> <span style="display: none; display: md-inline;">Tư vấn</span>
+        </button>
+
+        <button class="cart-btn" id="open-cart-btn">
+          <i class="ri-shopping-cart-2-line" style="font-size: 1.2rem;"></i>
+          <span>Giỏ Hàng</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Sub-Nav -->
+    <nav class="sub-nav">
+      <div class="container brand-list">
+        <div class="brand-item active" data-category="all">
+          <i class="ri-grid-fill"></i> Tất Cả
+        </div>
+        <div class="brand-item" data-category="apple">
+          <i class="ri-apple-fill"></i> Apple iPhone
+        </div>
+        <div class="brand-item" data-category="samsung">
+          <i class="ri-android-fill"></i> Samsung Galaxy
+        </div>
+        <div class="brand-item" data-category="gaming">
+          <i class="ri-gamepad-line"></i> Gaming Phone
+        </div>
+        <div class="brand-item" data-category="xiaomi">
+          <i class="ri-smartphone-line"></i> Xiaomi Flagship
+        </div>
+        <div class="brand-item" data-category="flagship">
+          <i class="ri-sparkles-line"></i> Siêu Phẩm Mới
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-tag">
+          <i class="ri-fire-fill" style="color: #ef4444;"></i> SIÊU PHẨM CÔNG NGHỆ 2026
+        </div>
+        <h1 class="hero-title">
+          Khám Phá Thế Giới <br>
+          <span class="gradient-text">Flagship Đỉnh Cao</span>
+        </h1>
+        <p class="hero-desc">
+          Sở hữu ngay các dòng điện thoại thông minh đỉnh cao nhất thế giới với mức giá ưu đãi cực sốc, trả góp 0% lãi suất cùng chế độ bảo hành 1 Đổi 1 duy nhất tại Apex Mobile.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#products-section" class="btn btn-primary" style="padding: 14px 32px; font-size: 1.05rem;">
+            <i class="ri-shopping-bag-fill"></i> Mua Ngay Ưu Đãi
+          </a>
+          <button class="btn btn-secondary" onclick="openProductModal('p1')" style="padding: 14px 28px;">
+            <i class="ri-play-circle-line"></i> Xem Chi Tiết iPhone 15 Pro
+          </button>
+        </div>
+
+        <div class="hero-perks">
+          <div class="perk-item">
+            <div class="perk-icon"><i class="ri-refresh-line"></i></div>
+            <div class="perk-text">
+              <h4>1 Đổi 1 30 Ngày</h4>
+              <p>Lỗi nhà sản xuất</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon"><i class="ri-shield-star-line"></i></div>
+            <div class="perk-text">
+              <h4>Bảo Hành 24T</h4>
+              <p>Chính hãng VN/A</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-icon"><i class="ri-percent-line"></i></div>
+            <div class="perk-text">
+              <h4>Trả Góp 0%</h4>
+              <p>Duyệt trong 5 phút</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero-image-wrapper">
+        <div class="hero-img-card">
+          <img src="assets/images/hero_phone.png" alt="Apex Titanium Flagship">
+          <div style="margin-top: 16px;">
+            <span class="badge badge-sale">GIẢM 20% HÔM NAY</span>
+            <h3 style="margin-top: 8px; font-size: 1.2rem;">Apex Titanium Vision Pro</h3>
+            <p style="color: var(--accent-cyan); font-weight: 800; font-size: 1.3rem;">22.990.000đ <span style="font-size: 0.9rem; color: var(--text-muted); text-decoration: line-through;">26.990.000đ</span></p>
+          </div>
+          
+          <div class="hero-card-floating">
+            <i class="ri-checkbox-circle-fill" style="color: var(--accent-emerald); font-size: 1.8rem;"></i>
+            <div style="text-align: left;">
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Đã bán trong tuần</div>
+              <div style="font-weight: 800; font-size: 0.95rem;">+1,420 Siêu Phẩm</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flash Sale Section -->
+  <section class="section" id="products-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <h2 class="section-title">Flash Sale <span style="color: #ef4444;">Giờ Vàng</span></h2>
+          <div class="timer">
+            <i class="ri-alarm-warning-line"></i>
+            <span>Kết thúc sau:</span>
+            <span class="timer-box" id="timer-h">05</span> : 
+            <span class="timer-box" id="timer-m">42</span> : 
+            <span class="timer-box" id="timer-s">15</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter & Sort Bar -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-label"><i class="ri-filter-3-line"></i> Lọc nhanh:</span>
+          <select id="sort-select" class="select-custom">
+            <option value="default">Mới nhất / Phổ biến</option>
+            <option value="price-asc">Giá: Thấp đến Cao</option>
+            <option value="price-desc">Giá: Cao đến Thấp</option>
+            <option value="rating">Đánh giá cao nhất</option>
+          </select>
+        </div>
+
+        <div style="font-size: 0.85rem; color: var(--text-muted);">
+          Gợi ý mã voucher: nhập <code style="color: var(--accent-pink); background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">APEX100</code> (Giảm 100k) hoặc <code style="color: var(--accent-cyan); background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 4px;">APEXVIP</code> (Giảm 500k) khi thanh toán.
+        </div>
+      </div>
+
+      <!-- Product Dynamic Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Javascript renders product cards here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banners Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container promo-grid">
+      <div class="promo-card">
+        <div class="promo-content">
+          <span class="badge badge-hot">DÀNH CHO iFAN</span>
+          <h3>Hệ Sinh Thái Apple VN/A</h3>
+          <p>Ưu đãi combo giảm thêm 1.500.000đ khi mua kèm AirPods Pro 2 và Apple Watch Series 9.</p>
+          <button class="btn btn-primary" onclick="openProductModal('p1')">Khám Phá iPhone</button>
+        </div>
+        <img src="assets/images/iphone_15_pro.png" alt="Apple iPhone Ecosystem" class="promo-img">
+      </div>
+
+      <div class="promo-card" style="border-color: rgba(6, 182, 212, 0.4);">
+        <div class="promo-content">
+          <span class="badge badge-new" style="background: linear-gradient(135deg, #06b6d4, #3b82f6);">GALAXY AI IS HERE</span>
+          <h3>Samsung S24 Ultra 5G</h3>
+          <p>Quyền năng Galaxy AI dịch thuật trực tiếp, thu phóng chuẩn quang học 100x cực đỉnh.</p>
+          <button class="btn btn-secondary" onclick="openProductModal('p2')">Trải Nghiệm AI</button>
+        </div>
+        <img src="assets/images/samsung_ultra.png" alt="Samsung S24 Ultra" class="promo-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-item">
+          <div class="why-icon"><i class="ri-truck-fast-line"></i></div>
+          <div class="why-info">
+            <h4>Giao Hàng Hỏa Tốc</h4>
+            <p>Nhận hàng trong 2H tại TP.HCM & Hà Nội.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="ri-verified-badge-line"></i></div>
+          <div class="why-info">
+            <h4>Chính Hãng 100%</h4>
+            <p>Đầy đủ hóa đơn VAT, xuất xứ nguồn gốc rõ ràng.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="ri-exchange-dollar-line"></i></div>
+          <div class="why-info">
+            <h4>Thu Cũ Đổi Mới</h4>
+            <p>Trợ giá thu cũ lên tới 3.000.000đ thủ tục đơn giản.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="ri-headphone-line"></i></div>
+          <div class="why-info">
+            <h4>Hỗ Trợ 24/7</h4>
+            <p>Đội ngũ chuyên viên tư vấn tận tâm chuyên nghiệp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer Overlay & Body -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <div class="cart-drawer-title">
+        <i class="ri-shopping-cart-2-line" style="color: var(--primary);"></i> Giỏ Hàng Của Bạn
+      </div>
+      <button class="close-btn" id="close-cart-btn"><i class="ri-close-line"></i></button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-drawer-body">
+      <!-- Dynamic cart items rendered via JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="promo-code-box">
+        <input type="text" id="coupon-input" class="promo-input" placeholder="Nhập mã giảm giá (VD: APEX100)">
+        <button class="btn btn-secondary" id="apply-coupon-btn" style="padding: 8px 16px; font-size: 0.85rem;">Áp Dụng</button>
+      </div>
+
+      <div class="cart-summary-line">
+        <span>Tạm tính:</span>
+        <span id="cart-subtotal">0đ</span>
+      </div>
+      <div class="cart-summary-line" style="color: var(--accent-pink);">
+        <span>Giảm giá:</span>
+        <span id="cart-discount">0đ</span>
+      </div>
+      <div class="cart-summary-total">
+        <span>Tổng tiền:</span>
+        <span id="cart-total" style="color: #38bdf8;">0đ</span>
+      </div>
+
+      <button class="btn btn-primary" id="checkout-btn" style="width: 100%; margin-top: 16px; padding: 14px;">
+        <i class="ri-bank-card-fill"></i> Tiến Hành Thanh Toán
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="product-modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" onclick="closeProductModal()"><i class="ri-close-line"></i></button>
+      <div id="product-modal-body">
+        <!-- Rendered by Javascript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="checkout-modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" onclick="closeCheckoutModal()"><i class="ri-close-line"></i></button>
+      <div id="checkout-modal-body">
+        <!-- Rendered by Javascript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="margin-bottom: 16px;">
+            <div class="logo-icon"><i class="ri-smartphone-line"></i></div>
+            <div>APEX <span class="gradient-text">MOBILE</span></div>
+          </div>
+          <p>Apex Mobile - Chuỗi cửa hàng bán lẻ điện thoại thông minh, máy tính bảng và phụ kiện công nghệ cao cấp chính hãng hàng đầu Việt Nam.</p>
+          <div style="display: flex; gap: 12px; margin-top: 20px;">
+            <button class="btn-icon"><i class="ri-facebook-fill"></i></button>
+            <button class="btn-icon"><i class="ri-youtube-fill"></i></button>
+            <button class="btn-icon"><i class="ri-tiktok-fill"></i></button>
+            <button class="btn-icon"><i class="ri-instagram-line"></i></button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Sản Phẩm HOT</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="openProductModal('p1')">iPhone 15 Pro Max</a></li>
+            <li><a href="#" onclick="openProductModal('p2')">Samsung Galaxy S24 Ultra</a></li>
+            <li><a href="#" onclick="openProductModal('p3')">ASUS ROG Phone 8 Pro</a></li>
+            <li><a href="#" onclick="openProductModal('p5')">Xiaomi 14 Ultra Ceramic</a></li>
+            <li><a href="#" onclick="openProductModal('p6')">iPhone 14 Pro Max VN/A</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Chính Sách & Hỗ Trợ</h4>
+          <ul class="footer-links">
+            <li><a href="#">Chính sách bảo hành 24T</a></li>
+            <li><a href="#">Chính sách đổi trả 1 Đổi 1</a></li>
+            <li><a href="#">Hướng dẫn mua hàng Trả Góp 0%</a></li>
+            <li><a href="#">Tra cứu đơn hàng online</a></li>
+            <li><a href="#">Hệ thống 50 Showroom</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Đăng Ký Nhận Ưu Đãi</h4>
+          <p style="font-size: 0.85rem; margin-bottom: 12px;">Nhập email để nhận Voucher giảm giá 500k cho đơn hàng đầu tiên!</p>
+          <div class="newsletter-box">
+            <input type="email" class="form-control" placeholder="Email của bạn..." style="font-size: 0.85rem;">
+            <button class="btn btn-primary" onclick="showToast('Đăng ký nhận bản tin ưu đãi thành công!', 'success')">Đăng Ký</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 APEX MOBILE STORE. All Rights Reserved. Designed with passion for technology.</div>
+        <div style="display: flex; gap: 16px; font-size: 1.2rem; color: var(--text-sub);">
+          <i class="ri-visa-line"></i>
+          <i class="ri-mastercard-line"></i>
+          <i class="ri-paypal-line"></i>
+          <i class="ri-bank-card-line"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main App Script -->
+  <script src="js/app.js"></script>
+</body>
+</html>
